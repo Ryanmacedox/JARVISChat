@@ -1,0 +1,77 @@
+/* J.A.R.V.I.S. — dados de treino e conhecimento inicial (escritos para este app) */
+(function(){
+var I={
+saudacao:'oi|ola|opa|e ai|bom dia|boa tarde|boa noite|oi jarvis|ola jarvis|hey|salve|fala jarvis|oi tudo certo|cheguei|alo|iae|ola meu assistente|bom dia jarvis|opa beleza',
+despedida:'tchau|ate mais|ate logo|falou|vou dormir|boa noite vou descansar|fui|ate amanha|encerrar conversa|preciso ir|vou sair agora|ate depois|adeus jarvis',
+bem_estar:'tudo bem|como voce esta|como vai|tudo certo com voce|voce esta bem|como esta se sentindo|como foi seu dia|ta tudo joia|e voce como vai|como andam as coisas',
+agradecimento:'obrigado|valeu|muito obrigado|agradeco|brigado|obrigada pela ajuda|valeu mesmo|grato|show obrigado|te devo essa',
+identidade:'quem e voce|qual e o seu nome|o que voce e|voce e uma ia|quem te criou|quem fez voce|se apresente|voce e o chatgpt|voce e humano|fale sobre voce|voce e um robo|de onde voce veio',
+capacidades:'o que voce sabe fazer|o que voce faz|ajuda|comandos|me mostre suas funcoes|como voce pode me ajudar|quais sao suas habilidades|lista de comandos|o que posso pedir|me ensina a usar voce',
+hora:'que horas sao|me diga as horas|qual a hora agora|horario atual|sabe me dizer a hora|ta que horas|hora certa|me fala o horario',
+data:'que dia e hoje|qual a data de hoje|data atual|que dia da semana e hoje|hoje e que dia|em que mes estamos|em que ano estamos|me diga a data|qual o dia de hoje',
+agenda_ver:'o que tenho na agenda|quais meus compromissos|minha agenda|tenho algo marcado|mostre meus eventos|o que tenho para hoje|estou livre amanha|quais reunioes tenho|tem alguma coisa pra mim essa semana|meu calendario',
+agenda_criar:'marque uma reuniao amanha as 10|agende dentista sexta as 15h|crie um evento hoje as 18|coloque consulta na agenda dia 20|marcar compromisso segunda de manha|anote na agenda aniversario sabado|adicione treino amanha as 7|me agenda um almoco quinta|marca ai futebol domingo as 16h|reserve um horario para estudar amanha',
+timer:'timer de 10 minutos|cronometro de 30 segundos|me avise em 5 minutos|me lembre daqui a 1 hora|conte 2 minutos|alarme em 15 minutos|inicie uma contagem de 3 minutos|me chama daqui 20 minutos|coloca um timer de 45 seg',
+calculo:'quanto e 2 mais 2|calcule 15 vezes 8|quanto da 100 dividido por 4|15 por cento de 300|raiz quadrada de 144|quanto e 7 ao quadrado|faz a conta 45 menos 12|metade de 90|o dobro de 35|some 10 e 20',
+conversao:'converta 10 km em milhas|quantos metros tem 5 quilometros|100 graus celsius em fahrenheit|2 horas em minutos|5 libras em quilos|transforme 3 litros em ml|quantos gb tem 2 tb|80 km por hora em metros por segundo|quanto e 6 pes em metros',
+memoria_salvar:'lembre que meu aniversario e em maio|anote que a senha do portao mudou de lugar|guarde essa informacao|memorize que eu gosto de cafe|nao esqueca que minha mae se chama ana|registre que o carro esta na oficina|quero que voce lembre disso|salve na memoria que torco para o santos',
+memoria_listar:'o que voce sabe sobre mim|o que voce lembra|minha memoria|o que voce guardou|mostre as memorias|o que ja te contei|o que voce aprendeu sobre mim',
+memoria_apagar:'apague toda a memoria|limpe sua memoria|esqueca tudo|apague o que sabe sobre mim|esqueca que eu gosto de cafe|remova da memoria o carro|delete minhas memorias',
+lista_add:'adicione leite na lista de compras|coloque pao na lista|inclua estudar na lista de tarefas|poe arroz nas compras|acrescente ovos a lista|anota ai na lista de compras banana|bota detergente na lista',
+lista_ver:'mostre a lista de compras|o que tem na minha lista|quais minhas tarefas|ler lista de compras|o que preciso comprar|minhas listas|mostra os afazeres',
+lista_remover:'remova leite da lista|tire o pao da lista de compras|apague a lista de compras|ja comprei o arroz|limpe a lista de tarefas|conclui a tarefa estudar|risca ovos da lista',
+piada:'conte uma piada|me faz rir|sabe alguma piada|quero ouvir algo engracado|manda uma piada|diga algo divertido|me alegra com humor',
+motivacao:'me motive|preciso de motivacao|estou desanimado com os estudos|diga uma frase motivacional|me da um incentivo|estou sem vontade de treinar|me anima ai',
+sorteio:'cara ou coroa|jogue um dado|sorteie um numero de 1 a 100|escolha entre pizza ou lanche|role um d20|decida por mim azul ou preto|me de um numero aleatorio',
+senha:'gere uma senha|crie uma senha forte|preciso de uma senha segura|gerar senha de 20 caracteres|me sugira uma senha',
+elogio:'voce e incrivel|muito bom jarvis|parabens|mandou bem|voce e o melhor|gostei da resposta|excelente trabalho|que inteligente',
+critica:'voce e burro|nao entendi nada|isso esta errado|resposta ruim|voce errou|nao foi isso que pedi|que resposta horrivel|ta tudo errado',
+status:'status do cerebro|como esta seu aprendizado|quanto voce ja aprendeu|diagnostico do sistema|relatorio do sistema|quanto espaco sua memoria usa',
+pesquisa:'pesquise sobre energia solar|busque na internet o preco do dolar|procure noticias de tecnologia|pesquisa ai o resultado do jogo|veja na web a previsao do tempo|noticias de hoje|cotacao do bitcoin|quanto custa um celular novo|ultimas novidades sobre carros',
+pergunta:'quem descobriu o brasil|o que e fotossintese|como funciona um motor|por que o ceu e azul|qual a capital da franca|quantos planetas existem|me explique a gravidade|onde fica o egito|quando foi a segunda guerra|o que significa algoritmo|como fazer um bolo|quem foi albert einstein|para que serve o figado|qual o maior oceano|como aprender ingles|o que e um buraco negro|como funciona a internet|quero saber sobre dinossauros|explique inteligencia artificial|qual a diferenca entre virus e bacteria|como se forma a chuva|quem inventou o aviao'
+};
+var PAIS='Afeganistão=Cabul|África do Sul=Pretória (executiva), Cidade do Cabo (legislativa) e Bloemfontein (judiciária)|Albânia=Tirana|Alemanha=Berlim|Andorra=Andorra-a-Velha|Angola=Luanda|Arábia Saudita=Riad|Argélia=Argel|Argentina=Buenos Aires|Armênia=Erevã|Austrália=Camberra|Áustria=Viena|Azerbaijão=Baku|Bahamas=Nassau|Bahrein=Manama|Bangladesh=Daca|Barbados=Bridgetown|Bélgica=Bruxelas|Belize=Belmopan|Benin=Porto-Novo|Bielorrússia=Minsk|Bolívia=Sucre (constitucional) e La Paz (sede do governo)|Bósnia e Herzegovina=Sarajevo|Botsuana=Gaborone|Brasil=Brasília|Brunei=Bandar Seri Begawan|Bulgária=Sófia|Burkina Faso=Uagadugu|Butão=Timbu|Cabo Verde=Praia|Camarões=Iaundé|Camboja=Phnom Penh|Canadá=Ottawa|Catar=Doha|Cazaquistão=Astana|Chade=N\'Djamena|Chile=Santiago|China=Pequim|Chipre=Nicósia|Colômbia=Bogotá|Coreia do Norte=Pyongyang|Coreia do Sul=Seul|Costa do Marfim=Yamoussoukro|Costa Rica=San José|Croácia=Zagreb|Cuba=Havana|Dinamarca=Copenhague|Egito=Cairo|El Salvador=San Salvador|Emirados Árabes Unidos=Abu Dhabi|Equador=Quito|Eritreia=Asmara|Eslováquia=Bratislava|Eslovênia=Liubliana|Espanha=Madri|Estados Unidos=Washington, D.C.|Estônia=Tallinn|Etiópia=Adis Abeba|Filipinas=Manila|Finlândia=Helsinque|França=Paris|Gabão=Libreville|Gana=Acra|Geórgia=Tbilisi|Grécia=Atenas|Guatemala=Cidade da Guatemala|Guiana=Georgetown|Guiné=Conacri|Guiné-Bissau=Bissau|Haiti=Porto Príncipe|Honduras=Tegucigalpa|Hungria=Budapeste|Iêmen=Sanaa|Índia=Nova Délhi|Indonésia=Jacarta (com a mudança para Nusantara em andamento)|Irã=Teerã|Iraque=Bagdá|Irlanda=Dublin|Islândia=Reykjavík|Israel=Jerusalém (status disputado internacionalmente)|Itália=Roma|Jamaica=Kingston|Japão=Tóquio|Jordânia=Amã|Kuwait=Cidade do Kuwait|Laos=Vientiane|Letônia=Riga|Líbano=Beirute|Libéria=Monróvia|Líbia=Trípoli|Liechtenstein=Vaduz|Lituânia=Vilnius|Luxemburgo=Luxemburgo|Madagascar=Antananarivo|Malásia=Kuala Lumpur|Mali=Bamako|Malta=Valeta|Marrocos=Rabat|México=Cidade do México|Mianmar=Naypyidaw|Moçambique=Maputo|Moldávia=Chisinau|Mônaco=Mônaco|Mongólia=Ulan Bator|Montenegro=Podgorica|Namíbia=Windhoek|Nepal=Katmandu|Nicarágua=Manágua|Níger=Niamei|Nigéria=Abuja|Noruega=Oslo|Nova Zelândia=Wellington|Omã=Mascate|Países Baixos=Amsterdã|Paquistão=Islamabad|Panamá=Cidade do Panamá|Papua Nova Guiné=Port Moresby|Paraguai=Assunção|Peru=Lima|Polônia=Varsóvia|Portugal=Lisboa|Quênia=Nairóbi|Quirguistão=Bishkek|Reino Unido=Londres|República Dominicana=Santo Domingo|República Tcheca=Praga|Romênia=Bucareste|Ruanda=Kigali|Rússia=Moscou|Senegal=Dacar|Sérvia=Belgrado|Singapura=Singapura|Síria=Damasco|Somália=Mogadíscio|Sudão=Cartum|Suécia=Estocolmo|Suíça=Berna|Suriname=Paramaribo|Tailândia=Bangcoc|Tanzânia=Dodoma|Timor-Leste=Díli|Togo=Lomé|Tunísia=Túnis|Turquia=Ancara|Ucrânia=Kiev|Uganda=Kampala|Uruguai=Montevidéu|Uzbequistão=Tashkent|Vaticano=Cidade do Vaticano|Venezuela=Caracas|Vietnã=Hanói|Zâmbia=Lusaka|Zimbábue=Harare';
+var UF='Acre=Rio Branco|Alagoas=Maceió|Amapá=Macapá|Amazonas=Manaus|Bahia=Salvador|Ceará=Fortaleza|Distrito Federal=Brasília|Espírito Santo=Vitória|Goiás=Goiânia|Maranhão=São Luís|Mato Grosso=Cuiabá|Mato Grosso do Sul=Campo Grande|Minas Gerais=Belo Horizonte|Pará=Belém|Paraíba=João Pessoa|Paraná=Curitiba|Pernambuco=Recife|Piauí=Teresina|Rio de Janeiro=Rio de Janeiro|Rio Grande do Norte=Natal|Rio Grande do Sul=Porto Alegre|Rondônia=Porto Velho|Roraima=Boa Vista|Santa Catarina=Florianópolis|São Paulo=São Paulo|Sergipe=Aracaju|Tocantins=Palmas';
+var F=[
+'Fotossíntese é o processo em que plantas, algas e algumas bactérias usam a luz do Sol, água e gás carbônico para produzir glicose e liberar oxigênio.',
+'A gravidade é a atração entre corpos com massa. Na superfície da Terra ela acelera objetos em cerca de 9,8 metros por segundo ao quadrado.',
+'Um buraco negro é uma região do espaço com gravidade tão intensa que nem a luz escapa dela. Muitos se formam quando estrelas muito massivas colapsam.',
+'O Sistema Solar tem oito planetas: Mercúrio, Vênus, Terra, Marte, Júpiter, Saturno, Urano e Netuno.',
+'Júpiter é o maior planeta do Sistema Solar e Mercúrio é o menor.',
+'Marte é chamado de planeta vermelho por causa do óxido de ferro em sua superfície.',
+'A Lua é o satélite natural da Terra e fica em média a 384 mil quilômetros de distância.',
+'O Sol é uma estrela. Sua luz leva cerca de 8 minutos e 20 segundos para chegar à Terra.',
+'A velocidade da luz no vácuo é de 299.792.458 metros por segundo.',
+'O céu é azul porque o ar espalha mais a luz azul, de onda curta, do que as outras cores. Esse efeito se chama espalhamento de Rayleigh.',
+'A chuva se forma quando a água evapora, o vapor sobe, esfria e se condensa em gotículas que crescem até ficarem pesadas e caírem.',
+'A água é formada por dois átomos de hidrogênio e um de oxigênio, H2O. Ao nível do mar ela ferve a 100 graus Celsius e congela a 0.',
+'O DNA é a molécula que guarda as instruções genéticas dos seres vivos, em formato de dupla hélice.',
+'Vírus não têm células e só se reproduzem dentro de um ser vivo. Bactérias são organismos de uma célula e podem ser combatidas com antibióticos, que não funcionam contra vírus.',
+'O coração bombeia o sangue pelo corpo, levando oxigênio e nutrientes às células.',
+'O fígado processa nutrientes, produz a bile e ajuda a eliminar substâncias tóxicas do sangue.',
+'Os pulmões fazem a troca gasosa: levam oxigênio para o sangue e retiram o gás carbônico.',
+'O Oceano Pacífico é o maior e mais profundo oceano da Terra.',
+'O Monte Everest, no Himalaia, é a montanha mais alta acima do nível do mar, com cerca de 8.849 metros.',
+'Os dinossauros não avianos foram extintos há cerca de 66 milhões de anos. As aves são descendentes de dinossauros.',
+'Algoritmo é uma sequência finita de passos bem definidos para resolver um problema.',
+'Inteligência artificial é a área da computação que cria sistemas capazes de realizar tarefas como reconhecer padrões, entender linguagem e tomar decisões.',
+'Uma rede neural é um modelo formado por camadas de conexões com pesos, ajustados durante o treino a partir de exemplos.',
+'A internet é uma rede mundial de computadores que trocam dados em pacotes usando os protocolos TCP/IP.',
+'HTML define a estrutura de uma página, CSS define a aparência e JavaScript define o comportamento.',
+'Python é uma linguagem de programação de sintaxe simples, muito usada em ciência de dados, automação e inteligência artificial.',
+'Quem descobriu o Brasil? Os portugueses chegaram ao Brasil em 22 de abril de 1500, na esquadra comandada por Pedro Álvares Cabral. A terra já era habitada por povos indígenas.',
+'A independência do Brasil foi proclamada em 7 de setembro de 1822 por Dom Pedro I.',
+'A Proclamação da República no Brasil foi em 15 de novembro de 1889.',
+'A Primeira Guerra Mundial durou de 1914 a 1918.',
+'A Segunda Guerra Mundial durou de 1939 a 1945.',
+'Albert Einstein foi um físico nascido na Alemanha, autor da teoria da relatividade. Recebeu o Nobel de Física de 1921.',
+'Isaac Newton formulou as três leis do movimento e a lei da gravitação universal.',
+'Santos Dumont voou com o 14-bis em Paris em 1906. Os irmãos Wright são reconhecidos em muitos países por voos anteriores, a partir de 1903.',
+'Um ano bissexto tem 366 dias. São bissextos os anos divisíveis por 4, exceto os divisíveis por 100 que não sejam divisíveis por 400.',
+'O número pi vale aproximadamente 3,14159 e é a razão entre a circunferência e o diâmetro de um círculo.',
+'O teorema de Pitágoras diz que, num triângulo retângulo, o quadrado da hipotenusa é a soma dos quadrados dos catetos.'
+];
+var P=['Por que o computador foi ao médico? Porque estava com um vírus.','O que o zero disse para o oito? Belo cinto.','Eu contaria uma piada sobre UDP, mas talvez o senhor não a receba.','Por que o programador confunde Halloween com Natal? Porque OCT 31 é igual a DEC 25.','Qual é o animal que vale por dois? O gato, porque ele é gato e mia.'];
+var MO=['Comece pequeno: dez minutos agora valem mais que uma hora que nunca começa.','Disciplina é continuar quando a empolgação já foi embora. Um passo hoje.','Errar é dado de treino. Até eu fico melhor assim.','Você não precisa fazer tudo hoje, só a próxima coisa.'];
+window.JarvisData={intents:I,paises:PAIS,estados:UF,fatos:F,piadas:P,motivacao:MO};
+})();
